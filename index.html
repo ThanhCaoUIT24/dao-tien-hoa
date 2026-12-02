@@ -307,6 +307,63 @@ main {
   background: var(--accent-soft);
 }
 
+.author-intro {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--teal);
+  border-radius: 14px;
+  padding: 1.75rem 1.9rem;
+  margin: 0 0 2.2rem;
+  box-shadow: var(--shadow);
+}
+
+.author-intro-kicker {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--teal);
+  margin: 0 0 0.35rem;
+}
+
+h2.author-intro-heading {
+  font-size: 1.32rem;
+  color: var(--accent);
+  margin: 0 0 0.3rem;
+}
+
+.author-intro-founders {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  color: var(--muted);
+  padding-bottom: 0.9rem;
+  margin: 0 0 1.1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.author-intro-founders strong {
+  color: var(--ink);
+}
+
+.author-intro-pillars {
+  margin: 0.65rem 0 1.15rem;
+  padding-left: 1.35rem;
+}
+
+.author-intro-pillars li {
+  margin-bottom: 0.48rem;
+}
+
+blockquote.author-intro-motto {
+  margin: 1.2rem 0 0;
+  padding: 0.8rem 1.15rem;
+  border-left: 4px solid var(--accent);
+  background: var(--surface-alt);
+  border-radius: 0 10px 10px 0;
+  font-style: italic;
+}
+
 .book-toc {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -681,6 +738,9 @@ footer.doc-footer {
   .book-cover-wrap { max-width: 145mm; margin: 0 auto 8mm; }
   .book-cover-img { max-height: 210mm; width: auto; max-width: 100%; box-shadow: none; border-radius: 3px; }
   .hero-actions { display: none !important; }
+  .author-intro { box-shadow: none; border-color: #cccccc; border-left-color: #333333; padding: 1rem 1.2rem; page-break-after: always; break-inside: avoid; }
+  h2.author-intro-heading { color: #000000; }
+  blockquote.author-intro-motto { background: #f7f7f7; border-left-color: #333333; }
 }
 
 .search-box {
@@ -778,6 +838,7 @@ details.example-details .example-body {
   .search-box { width: 100%; order: 10; }
   .search-box input { flex: 1; width: auto; }
   .book-toc { padding: 1.2rem 1rem 1.3rem; }
+  .author-intro { padding: 1.25rem 1.1rem; }
   ul.book-toc-list { padding-left: 0; }
   ul.book-toc-list a { font-size: 0.85rem; }
 }
@@ -806,7 +867,7 @@ details.example-details .example-body {
   </div>
 </header>
 <div class="layout">
-  <aside id="toc-sidebar" aria-label="Mục lục điều hướng"><p class="toc-title">Mục lục Đạo Tiến Hóa 6.1</p><ul><li class="toc-h1"><a href="#muc-luc">MỤC LỤC TOÀN SÁCH</a></li><li class="toc-h1"><a href="#phan-mo-dau-khai-tam-va-dinh-huong">PHẦN MỞ ĐẦU – KHAI TÂM VÀ ĐỊNH HƯỚNG</a></li><li class="toc-h2"><a href="#loi-mo-dau-viet-cho-nhung-ai-dang-do-duong-trong-suong-mu">LỜI MỞ ĐẦU: VIẾT CHO NHỮNG AI ĐANG DÒ ĐƯỜNG TRONG SƯƠNG MÙ</a></li><li class="toc-h2"><a href="#loi-huong-tam-mot-phut-truoc-khi-mo-trang-sach">LỜI HƯỚNG TÂM: MỘT PHÚT TRƯỚC KHI MỞ TRANG SÁCH</a></li><li class="toc-h2"><a href="#loi-dinh-huong-kien-truc-tu-tuong-cua-dao-tien-hoa">LỜI ĐỊNH HƯỚNG: KIẾN TRÚC TƯ TƯỞNG CỦA ĐẠO TIẾN HÓA</a></li><li class="toc-h1"><a href="#quyen-i-khai-mo">QUYỂN I – KHAI MỞ</a></li><li class="toc-h2"><a href="#chuong-1-cuoc-doi-la-mot-qua-trinh-hoc-hoi">CHƯƠNG 1. CUỘC ĐỜI LÀ MỘT QUÁ TRÌNH HỌC HỎI</a></li><li class="toc-h2"><a href="#chuong-2-thuc-tai-la-nguoi-thay">CHƯƠNG 2. THỰC TẠI LÀ NGƯỜI THẦY</a></li><li class="toc-h2"><a href="#chuong-3-giai-phong-ban-than-khoi-noi-so-sai-lam">CHƯƠNG 3. GIẢI PHÓNG BẢN THÂN KHỎI NỖI SỢ SAI LẦM</a></li><li class="toc-h2"><a href="#chuong-4-dinh-nghia-lai-thanh-cong">CHƯƠNG 4. ĐỊNH NGHĨA LẠI THÀNH CÔNG</a></li><li class="toc-h1"><a href="#quyen-ii-nhung-quy-luat-cua-su-tien-hoa">QUYỂN II – NHỮNG QUY LUẬT CỦA SỰ TIẾN HÓA</a></li><li class="toc-h2"><a href="#chuong-5-nghe-thuat-quan-sat">CHƯƠNG 5. NGHỆ THUẬT QUAN SÁT</a></li><li class="toc-h2"><a href="#chuong-6-suc-manh-cua-hanh-dong">CHƯƠNG 6. SỨC MẠNH CỦA HÀNH ĐỘNG</a></li><li class="toc-h2"><a href="#chuong-7-tri-tue-cua-phan-hoi">CHƯƠNG 7. TRÍ TUỆ CỦA PHẢN HỒI</a></li><li class="toc-h2"><a href="#chuong-8-nghe-thuat-thay-doi-va-tu-sua-chua">CHƯƠNG 8. NGHỆ THUẬT THAY ĐỔI VÀ TỰ SỬA CHỮA</a></li><li class="toc-h2"><a href="#chuong-9-kham-pha-va-khai-thac">CHƯƠNG 9. KHÁM PHÁ VÀ KHAI THÁC</a></li><li class="toc-h2"><a href="#chuong-10-phan-thuong-va-cam-bay">CHƯƠNG 10. PHẦN THƯỞNG VÀ CẠM BẪY</a></li><li class="toc-h2"><a href="#chuong-11-tam-nhin-dai-han">CHƯƠNG 11. TẦM NHÌN DÀI HẠN</a></li><li class="toc-h2"><a href="#chuong-12-chien-luoc-va-su-kien-dinh-co-tri-tue">CHƯƠNG 12. CHIẾN LƯỢC VÀ SỰ KIÊN ĐỊNH CÓ TRÍ TUỆ</a></li><li class="toc-h2"><a href="#chuong-13-tien-hoa-trong-an-toan">CHƯƠNG 13. TIẾN HÓA TRONG AN TOÀN</a></li><li class="toc-h2"><a href="#chuong-14-suc-manh-cua-moi-truong">CHƯƠNG 14. SỨC MẠNH CỦA MÔI TRƯỜNG</a></li><li class="toc-h1"><a href="#quyen-iii-con-duong-thuc-hanh">QUYỂN III – CON ĐƯỜNG THỰC HÀNH</a></li><li class="toc-h2"><a href="#chuong-15-nhung-giao-ly-cot-loi">CHƯƠNG 15. NHỮNG GIÁO LÝ CỐT LÕI</a></li><li class="toc-h2"><a href="#chuong-16-gioi-luat-thuc-hanh-va-hien-chuong-chong-sung-bai">CHƯƠNG 16. GIỚI LUẬT THỰC HÀNH VÀ HIẾN CHƯƠNG CHỐNG SÙNG BÁI</a></li><li class="toc-h2"><a href="#chuong-17-nghi-thuc-hang-ngay-va-chu-ky-phan-chieu">CHƯƠNG 17. NGHI THỨC HẰNG NGÀY VÀ CHU KỲ PHẢN CHIẾU</a></li><li class="toc-h2"><a href="#chuong-18-mo-hinh-ra-quyet-dinh-muoi-buoc-sage-va-bay-quy-tac-dieu-huong">CHƯƠNG 18. MÔ HÌNH RA QUYẾT ĐỊNH MƯỜI BƯỚC SAGE VÀ BẢY QUY TẮC ĐIỀU HƯỚNG</a></li><li class="toc-h2"><a href="#chuong-19-nghe-thuat-vuot-qua-that-bai-quy-trinh-bay-buoc">CHƯƠNG 19. NGHỆ THUẬT VƯỢT QUA THẤT BẠI (QUY TRÌNH BẢY BƯỚC)</a></li><li class="toc-h2"><a href="#chuong-20-xay-dung-he-thong-song-ben-vung">CHƯƠNG 20. XÂY DỰNG HỆ THỐNG SỐNG BỀN VỮNG</a></li><li class="toc-h2"><a href="#chuong-21-hoc-tap-tang-toc-va-sieu-hoc-tap">CHƯƠNG 21. HỌC TẬP TĂNG TỐC VÀ SIÊU HỌC TẬP</a></li><li class="toc-h1"><a href="#quyen-iv-nghe-thuat-kien-tao-cuoc-doi">QUYỂN IV – NGHỆ THUẬT KIẾN TẠO CUỘC ĐỜI</a></li><li class="toc-h2"><a href="#chuong-22-tri-tue-va-hoc-tap-linh-vuc-1">CHƯƠNG 22. TRÍ TUỆ VÀ HỌC TẬP <em>(Lĩnh vực 1)</em></a></li><li class="toc-h2"><a href="#chuong-23-su-nghiep-va-kinh-doanh-linh-vuc-2-3">CHƯƠNG 23. SỰ NGHIỆP VÀ KINH DOANH <em>(Lĩnh vực 2 &amp; 3)</em></a></li><li class="toc-h2"><a href="#chuong-24-tai-chinh-ca-nhan-linh-vuc-4">CHƯƠNG 24. TÀI CHÍNH CÁ NHÂN <em>(Lĩnh vực 4)</em></a></li><li class="toc-h2"><a href="#chuong-25-tinh-yeu-gia-dinh-va-quan-he-con-nguoi-linh-vuc-5">CHƯƠNG 25. TÌNH YÊU, GIA ĐÌNH VÀ QUAN HỆ CON NGƯỜI <em>(Lĩnh vực 5)</em></a></li><li class="toc-h2"><a href="#chuong-26-suc-khoe-va-ky-luat-ban-than-linh-vuc-6-7">CHƯƠNG 26. SỨC KHỎE VÀ KỶ LUẬT BẢN THÂN <em>(Lĩnh vực 6 &amp; 7)</em></a></li><li class="toc-h2"><a href="#chuong-27-khung-hoang-nghich-canh-va-tai-thiet-cuoc-doi-linh-vuc-8">CHƯƠNG 27. KHỦNG HOẢNG, NGHỊCH CẢNH VÀ TÁI THIẾT CUỘC ĐỜI <em>(Lĩnh vực 8)</em></a></li><li class="toc-h1"><a href="#quyen-v-su-truong-thanh">QUYỂN V – SỰ TRƯỞNG THÀNH</a></li><li class="toc-h2"><a href="#chuong-28-vuot-qua-su-chap-truoc-vao-thanh-tich">CHƯƠNG 28. VƯỢT QUA SỰ CHẤP TRƯỚC VÀO THÀNH TÍCH</a></li><li class="toc-h2"><a href="#chuong-29-song-tu-chu-trong-mot-the-gioi-bat-dinh">CHƯƠNG 29. SỐNG TỰ CHỦ TRONG MỘT THẾ GIỚI BẤT ĐỊNH</a></li><li class="toc-h2"><a href="#chuong-30-dong-gop-va-dong-tien-hoa">CHƯƠNG 30. ĐÓNG GÓP, ĐỒNG TIẾN HÓA VÀ VÙNG PHI TỐI ƯU HÓA</a></li><li class="toc-h2"><a href="#chuong-31-phan-bien-chinh-he-tu-tuong-muoi-loi-phe-binh-manh-me-nhat-va-phep-thu-nguoc">CHƯƠNG 31. PHẢN BIỆN CHÍNH HỆ TƯ TƯỞNG – MƯỜI LỜI PHÊ BÌNH MẠNH MẼ NHẤT VÀ PHÉP THỬ NGƯỢC</a></li><li class="toc-h2"><a href="#chuong-32-mo-ra-hanh-trinh-suot-doi">CHƯƠNG 32. MỞ RA HÀNH TRÌNH SUỐT ĐỜI</a></li><li class="toc-h1"><a href="#phu-luc-thuc-hanh-va-ho-so-khoa-hoc">PHỤ LỤC THỰC HÀNH VÀ HỒ SƠ KHOA HỌC</a></li><li class="toc-h2"><a href="#bang-tom-tat-mot-trang-bo-tui-thuc-hanh">TÓM TẮT MỘT TRANG: LA BÀN BỎ TÚI ĐẠO TIẾN HÓA</a></li><li class="toc-h2"><a href="#phu-luc-a-chuong-trinh-thuc-hanh-30-ngay-khoi-dau-nhe-nhang">PHỤ LỤC A. CHƯƠNG TRÌNH THỰC HÀNH 30 NGÀY (KHỞI ĐẦU NHẸ NHÀNG)</a></li><li class="toc-h2"><a href="#phu-luc-b-chuong-trinh-chuyen-hoa-ban-than-90-ngay">PHỤ LỤC B. CHƯƠNG TRÌNH CHUYỂN HÓA BẢN THÂN 90 NGÀY</a></li><li class="toc-h2"><a href="#phu-luc-c-nhat-ky-hoc-hoi-tu-trai-nghiem-experience-replay-journal">PHỤ LỤC C. NHẬT KÝ HỌC HỎI TỪ TRẢI NGHIỆM (EXPERIENCE REPLAY JOURNAL)</a></li><li class="toc-h2"><a href="#phu-luc-d-mau-danh-gia-quyet-dinh-sage-10-buoc">PHỤ LỤC D. MẪU ĐÁNH GIÁ QUYẾT ĐỊNH SAGE (10 BƯỚC)</a></li><li class="toc-h2"><a href="#phu-luc-e-mau-chuyen-hoa-that-bai-7-buoc-dong-bo-chuong-19">PHỤ LỤC E. MẪU CHUYỂN HÓA THẤT BẠI (7 BƯỚC — ĐỒNG BỘ CHƯƠNG 19)</a></li><li class="toc-h2"><a href="#phu-luc-f-mau-xay-dung-he-gia-tri-ca-nhan-hoi-dong-ba-tang-la-ban-muoi-chieu">PHỤ LỤC F. MẪU XÂY DỰNG HỆ GIÁ TRỊ CÁ NHÂN (HỘI ĐỒNG BA TẦNG &amp; LA BÀN MƯỜI CHIỀU)</a></li><li class="toc-h2"><a href="#phu-luc-g-ban-do-chuyen-hoa-6-buoc-g01-g40-va-doi-chieu-17-giao-ly">PHỤ LỤC G. BẢN ĐỒ CHUYỂN HÓA 6 BƯỚC (G01–G40) VÀ ĐỐI CHIẾU HỆ GIÁO LÝ</a></li><li class="toc-h2"><a href="#phu-luc-h-tong-hop-lap-luan-doi-thoai-triet-hoc-gioi-han-va-tai-lieu-tham-khao">PHỤ LỤC H. TỔNG HỢP LẬP LUẬN, ĐỐI THOẠI TRIẾT HỌC, GIỚI HẠN VÀ TÀI LIỆU THAM KHẢO</a></li><li class="toc-h2"><a href="#phu-luc-i-hien-chuong-chong-giao-dieu-va-bao-cao-kiem-dinh">PHỤ LỤC I. HIẾN CHƯƠNG CHỐNG GIÁO ĐIỀU, DẤU HIỆU LẠM DỤNG VÀ BÁO CÁO KIỂM ĐỊNH 10 BƯỚC</a></li></ul></aside>
+  <aside id="toc-sidebar" aria-label="Mục lục điều hướng"><p class="toc-title">Mục lục Đạo Tiến Hóa 6.1</p><ul><li class="toc-h1"><a href="#gioi-thieu-tac-gia">GIỚI THIỆU TÁC GIẢ</a></li><li class="toc-h1"><a href="#muc-luc">MỤC LỤC TOÀN SÁCH</a></li><li class="toc-h1"><a href="#phan-mo-dau-khai-tam-va-dinh-huong">PHẦN MỞ ĐẦU – KHAI TÂM VÀ ĐỊNH HƯỚNG</a></li><li class="toc-h2"><a href="#loi-mo-dau-viet-cho-nhung-ai-dang-do-duong-trong-suong-mu">LỜI MỞ ĐẦU: VIẾT CHO NHỮNG AI ĐANG DÒ ĐƯỜNG TRONG SƯƠNG MÙ</a></li><li class="toc-h2"><a href="#loi-huong-tam-mot-phut-truoc-khi-mo-trang-sach">LỜI HƯỚNG TÂM: MỘT PHÚT TRƯỚC KHI MỞ TRANG SÁCH</a></li><li class="toc-h2"><a href="#loi-dinh-huong-kien-truc-tu-tuong-cua-dao-tien-hoa">LỜI ĐỊNH HƯỚNG: KIẾN TRÚC TƯ TƯỞNG CỦA ĐẠO TIẾN HÓA</a></li><li class="toc-h1"><a href="#quyen-i-khai-mo">QUYỂN I – KHAI MỞ</a></li><li class="toc-h2"><a href="#chuong-1-cuoc-doi-la-mot-qua-trinh-hoc-hoi">CHƯƠNG 1. CUỘC ĐỜI LÀ MỘT QUÁ TRÌNH HỌC HỎI</a></li><li class="toc-h2"><a href="#chuong-2-thuc-tai-la-nguoi-thay">CHƯƠNG 2. THỰC TẠI LÀ NGƯỜI THẦY</a></li><li class="toc-h2"><a href="#chuong-3-giai-phong-ban-than-khoi-noi-so-sai-lam">CHƯƠNG 3. GIẢI PHÓNG BẢN THÂN KHỎI NỖI SỢ SAI LẦM</a></li><li class="toc-h2"><a href="#chuong-4-dinh-nghia-lai-thanh-cong">CHƯƠNG 4. ĐỊNH NGHĨA LẠI THÀNH CÔNG</a></li><li class="toc-h1"><a href="#quyen-ii-nhung-quy-luat-cua-su-tien-hoa">QUYỂN II – NHỮNG QUY LUẬT CỦA SỰ TIẾN HÓA</a></li><li class="toc-h2"><a href="#chuong-5-nghe-thuat-quan-sat">CHƯƠNG 5. NGHỆ THUẬT QUAN SÁT</a></li><li class="toc-h2"><a href="#chuong-6-suc-manh-cua-hanh-dong">CHƯƠNG 6. SỨC MẠNH CỦA HÀNH ĐỘNG</a></li><li class="toc-h2"><a href="#chuong-7-tri-tue-cua-phan-hoi">CHƯƠNG 7. TRÍ TUỆ CỦA PHẢN HỒI</a></li><li class="toc-h2"><a href="#chuong-8-nghe-thuat-thay-doi-va-tu-sua-chua">CHƯƠNG 8. NGHỆ THUẬT THAY ĐỔI VÀ TỰ SỬA CHỮA</a></li><li class="toc-h2"><a href="#chuong-9-kham-pha-va-khai-thac">CHƯƠNG 9. KHÁM PHÁ VÀ KHAI THÁC</a></li><li class="toc-h2"><a href="#chuong-10-phan-thuong-va-cam-bay">CHƯƠNG 10. PHẦN THƯỞNG VÀ CẠM BẪY</a></li><li class="toc-h2"><a href="#chuong-11-tam-nhin-dai-han">CHƯƠNG 11. TẦM NHÌN DÀI HẠN</a></li><li class="toc-h2"><a href="#chuong-12-chien-luoc-va-su-kien-dinh-co-tri-tue">CHƯƠNG 12. CHIẾN LƯỢC VÀ SỰ KIÊN ĐỊNH CÓ TRÍ TUỆ</a></li><li class="toc-h2"><a href="#chuong-13-tien-hoa-trong-an-toan">CHƯƠNG 13. TIẾN HÓA TRONG AN TOÀN</a></li><li class="toc-h2"><a href="#chuong-14-suc-manh-cua-moi-truong">CHƯƠNG 14. SỨC MẠNH CỦA MÔI TRƯỜNG</a></li><li class="toc-h1"><a href="#quyen-iii-con-duong-thuc-hanh">QUYỂN III – CON ĐƯỜNG THỰC HÀNH</a></li><li class="toc-h2"><a href="#chuong-15-nhung-giao-ly-cot-loi">CHƯƠNG 15. NHỮNG GIÁO LÝ CỐT LÕI</a></li><li class="toc-h2"><a href="#chuong-16-gioi-luat-thuc-hanh-va-hien-chuong-chong-sung-bai">CHƯƠNG 16. GIỚI LUẬT THỰC HÀNH VÀ HIẾN CHƯƠNG CHỐNG SÙNG BÁI</a></li><li class="toc-h2"><a href="#chuong-17-nghi-thuc-hang-ngay-va-chu-ky-phan-chieu">CHƯƠNG 17. NGHI THỨC HẰNG NGÀY VÀ CHU KỲ PHẢN CHIẾU</a></li><li class="toc-h2"><a href="#chuong-18-mo-hinh-ra-quyet-dinh-muoi-buoc-sage-va-bay-quy-tac-dieu-huong">CHƯƠNG 18. MÔ HÌNH RA QUYẾT ĐỊNH MƯỜI BƯỚC SAGE VÀ BẢY QUY TẮC ĐIỀU HƯỚNG</a></li><li class="toc-h2"><a href="#chuong-19-nghe-thuat-vuot-qua-that-bai-quy-trinh-bay-buoc">CHƯƠNG 19. NGHỆ THUẬT VƯỢT QUA THẤT BẠI (QUY TRÌNH BẢY BƯỚC)</a></li><li class="toc-h2"><a href="#chuong-20-xay-dung-he-thong-song-ben-vung">CHƯƠNG 20. XÂY DỰNG HỆ THỐNG SỐNG BỀN VỮNG</a></li><li class="toc-h2"><a href="#chuong-21-hoc-tap-tang-toc-va-sieu-hoc-tap">CHƯƠNG 21. HỌC TẬP TĂNG TỐC VÀ SIÊU HỌC TẬP</a></li><li class="toc-h1"><a href="#quyen-iv-nghe-thuat-kien-tao-cuoc-doi">QUYỂN IV – NGHỆ THUẬT KIẾN TẠO CUỘC ĐỜI</a></li><li class="toc-h2"><a href="#chuong-22-tri-tue-va-hoc-tap-linh-vuc-1">CHƯƠNG 22. TRÍ TUỆ VÀ HỌC TẬP <em>(Lĩnh vực 1)</em></a></li><li class="toc-h2"><a href="#chuong-23-su-nghiep-va-kinh-doanh-linh-vuc-2-3">CHƯƠNG 23. SỰ NGHIỆP VÀ KINH DOANH <em>(Lĩnh vực 2 &amp; 3)</em></a></li><li class="toc-h2"><a href="#chuong-24-tai-chinh-ca-nhan-linh-vuc-4">CHƯƠNG 24. TÀI CHÍNH CÁ NHÂN <em>(Lĩnh vực 4)</em></a></li><li class="toc-h2"><a href="#chuong-25-tinh-yeu-gia-dinh-va-quan-he-con-nguoi-linh-vuc-5">CHƯƠNG 25. TÌNH YÊU, GIA ĐÌNH VÀ QUAN HỆ CON NGƯỜI <em>(Lĩnh vực 5)</em></a></li><li class="toc-h2"><a href="#chuong-26-suc-khoe-va-ky-luat-ban-than-linh-vuc-6-7">CHƯƠNG 26. SỨC KHỎE VÀ KỶ LUẬT BẢN THÂN <em>(Lĩnh vực 6 &amp; 7)</em></a></li><li class="toc-h2"><a href="#chuong-27-khung-hoang-nghich-canh-va-tai-thiet-cuoc-doi-linh-vuc-8">CHƯƠNG 27. KHỦNG HOẢNG, NGHỊCH CẢNH VÀ TÁI THIẾT CUỘC ĐỜI <em>(Lĩnh vực 8)</em></a></li><li class="toc-h1"><a href="#quyen-v-su-truong-thanh">QUYỂN V – SỰ TRƯỞNG THÀNH</a></li><li class="toc-h2"><a href="#chuong-28-vuot-qua-su-chap-truoc-vao-thanh-tich">CHƯƠNG 28. VƯỢT QUA SỰ CHẤP TRƯỚC VÀO THÀNH TÍCH</a></li><li class="toc-h2"><a href="#chuong-29-song-tu-chu-trong-mot-the-gioi-bat-dinh">CHƯƠNG 29. SỐNG TỰ CHỦ TRONG MỘT THẾ GIỚI BẤT ĐỊNH</a></li><li class="toc-h2"><a href="#chuong-30-dong-gop-va-dong-tien-hoa">CHƯƠNG 30. ĐÓNG GÓP, ĐỒNG TIẾN HÓA VÀ VÙNG PHI TỐI ƯU HÓA</a></li><li class="toc-h2"><a href="#chuong-31-phan-bien-chinh-he-tu-tuong-muoi-loi-phe-binh-manh-me-nhat-va-phep-thu-nguoc">CHƯƠNG 31. PHẢN BIỆN CHÍNH HỆ TƯ TƯỞNG – MƯỜI LỜI PHÊ BÌNH MẠNH MẼ NHẤT VÀ PHÉP THỬ NGƯỢC</a></li><li class="toc-h2"><a href="#chuong-32-mo-ra-hanh-trinh-suot-doi">CHƯƠNG 32. MỞ RA HÀNH TRÌNH SUỐT ĐỜI</a></li><li class="toc-h1"><a href="#phu-luc-thuc-hanh-va-ho-so-khoa-hoc">PHỤ LỤC THỰC HÀNH VÀ HỒ SƠ KHOA HỌC</a></li><li class="toc-h2"><a href="#bang-tom-tat-mot-trang-bo-tui-thuc-hanh">TÓM TẮT MỘT TRANG: LA BÀN BỎ TÚI ĐẠO TIẾN HÓA</a></li><li class="toc-h2"><a href="#phu-luc-a-chuong-trinh-thuc-hanh-30-ngay-khoi-dau-nhe-nhang">PHỤ LỤC A. CHƯƠNG TRÌNH THỰC HÀNH 30 NGÀY (KHỞI ĐẦU NHẸ NHÀNG)</a></li><li class="toc-h2"><a href="#phu-luc-b-chuong-trinh-chuyen-hoa-ban-than-90-ngay">PHỤ LỤC B. CHƯƠNG TRÌNH CHUYỂN HÓA BẢN THÂN 90 NGÀY</a></li><li class="toc-h2"><a href="#phu-luc-c-nhat-ky-hoc-hoi-tu-trai-nghiem-experience-replay-journal">PHỤ LỤC C. NHẬT KÝ HỌC HỎI TỪ TRẢI NGHIỆM (EXPERIENCE REPLAY JOURNAL)</a></li><li class="toc-h2"><a href="#phu-luc-d-mau-danh-gia-quyet-dinh-sage-10-buoc">PHỤ LỤC D. MẪU ĐÁNH GIÁ QUYẾT ĐỊNH SAGE (10 BƯỚC)</a></li><li class="toc-h2"><a href="#phu-luc-e-mau-chuyen-hoa-that-bai-7-buoc-dong-bo-chuong-19">PHỤ LỤC E. MẪU CHUYỂN HÓA THẤT BẠI (7 BƯỚC — ĐỒNG BỘ CHƯƠNG 19)</a></li><li class="toc-h2"><a href="#phu-luc-f-mau-xay-dung-he-gia-tri-ca-nhan-hoi-dong-ba-tang-la-ban-muoi-chieu">PHỤ LỤC F. MẪU XÂY DỰNG HỆ GIÁ TRỊ CÁ NHÂN (HỘI ĐỒNG BA TẦNG &amp; LA BÀN MƯỜI CHIỀU)</a></li><li class="toc-h2"><a href="#phu-luc-g-ban-do-chuyen-hoa-6-buoc-g01-g40-va-doi-chieu-17-giao-ly">PHỤ LỤC G. BẢN ĐỒ CHUYỂN HÓA 6 BƯỚC (G01–G40) VÀ ĐỐI CHIẾU HỆ GIÁO LÝ</a></li><li class="toc-h2"><a href="#phu-luc-h-tong-hop-lap-luan-doi-thoai-triet-hoc-gioi-han-va-tai-lieu-tham-khao">PHỤ LỤC H. TỔNG HỢP LẬP LUẬN, ĐỐI THOẠI TRIẾT HỌC, GIỚI HẠN VÀ TÀI LIỆU THAM KHẢO</a></li><li class="toc-h2"><a href="#phu-luc-i-hien-chuong-chong-giao-dieu-va-bao-cao-kiem-dinh">PHỤ LỤC I. HIẾN CHƯƠNG CHỐNG GIÁO ĐIỀU, DẤU HIỆU LẠM DỤNG VÀ BÁO CÁO KIỂM ĐỊNH 10 BƯỚC</a></li></ul></aside>
   <main>
 
 <div class="hero-banner" id="top">
@@ -822,6 +883,23 @@ details.example-details .example-body {
     <a class="btn-read" href="#loi-mo-dau-viet-cho-nhung-ai-dang-do-duong-trong-suong-mu">Bắt đầu đọc</a>
   </div>
 </div>
+
+<section class="author-intro" aria-label="Lời giới thiệu tác giả">
+  <div class="author-intro-kicker">Lời giới thiệu tác giả &amp; tác phẩm</div>
+  <h2 id="gioi-thieu-tac-gia" class="author-intro-heading">THE REINFORCEMENT WAY – ĐẠO TIẾN HÓA</h2>
+  <p class="author-intro-founders">Đồng sáng lập: <strong>Cao Lê Công Thành &bull; Thái Khắc Anh Tuấn</strong></p>
+  <p>Phần lớn sách kỹ năng bán cho bạn một lời hứa ngọt ngào: chỉ cần đủ ý chí và tích cực, bạn sẽ thắng. Thực tại lạnh lùng hơn thế — nhiều người kiệt sức không phải vì thiếu cố gắng, mà vì họ đang dốc toàn lực chạy trên một tấm bản đồ đã sai.</p>
+  <p><strong>Đạo Tiến Hóa</strong> không vẽ thêm ảo tưởng, không lập giáo điều, càng không biến con người thành cỗ máy tối ưu hóa. Đặt Học tăng cường (<em>Reinforcement Learning</em>) đối thoại thẳng thắn cùng khoa học thần kinh, tâm lý học hành vi và minh triết Đông – Tây, <strong>Cao Lê Công Thành</strong> và <strong>Thái Khắc Anh Tuấn</strong> khai lập một triết lý sống thế tục, thực chứng và luôn biết tự sửa mình.</p>
+  <p>Qua 32 chương đi thẳng vào học tập, sự nghiệp, tài chính, tình yêu, sức khỏe và nghịch cảnh, cuốn sách trao cho bạn bốn bản lĩnh cốt lõi để đứng vững giữa bất định:</p>
+  <ul class="author-intro-pillars">
+    <li>Đọc đúng thực tại trước khi phản ứng theo câu chuyện do nỗi sợ vẽ ra.</li>
+    <li>Thử nhỏ ở cửa hai chiều, dựng <em>Sàn An toàn</em> bất khả xâm phạm trước mọi canh bạc cửa một chiều.</li>
+    <li>Tách sai lầm khỏi phẩm giá, biến vấp ngã thành dữ liệu mà không thần thánh hóa nỗi đau.</li>
+    <li>Đặt thước đo xuống đúng lúc, bảo vệ <em>Vùng Phi Tối Ưu Hóa</em> cho giấc ngủ, tình thương và sự hiện diện trọn vẹn.</li>
+  </ul>
+  <p>Không giáo chủ. Không đòi hỏi đức tin. Không dùng thành tích đo giá trị làm người. Hai người đồng sáng lập trao lại cho bạn một <strong>Vòng tròn để hở</strong> — đủ sắc bén để soi đường giữa sương mù, và đủ trung thực để chính bạn có quyền chất vấn, sửa đổi và tự do bước đi.</p>
+  <blockquote class="author-intro-motto"><p>“Sống là học hỏi. Hành động là trải nghiệm. Thực tại là người thầy. Tiến hóa là con đường.”</p></blockquote>
+</section>
 
 <nav class="book-toc" aria-label="Mục lục toàn sách">
   <div class="book-toc-header">
